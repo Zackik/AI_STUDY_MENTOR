@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- StudyAI Theme Colors -->
+    <color name="bg_app">#FCF8FF</color>
+    <color name="primary">#3525CD</color>
+    <color name="primary_container">#4F46E5</color>
+    <color name="primary_hover">#2819A8</color>
+    <color name="secondary">#712AE2</color>
+    <color name="on_surface">#100563</color>
+    <color name="on_surface_variant">#464555</color>
+    <color name="outline_variant">#C7C4D8</color>
+    <color name="outline">#777587</color>
+    <color name="surface_container">#EFEBFF</color>
+    <color name="surface_container_low">#F5F2FF</color>
+    <color name="surface_container_highest">#E2DFFF</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="green_tertiary">#006E4B</color>
+    <color name="green_indicator">#10B981</color>
+    <color name="amber_bg">#FEF3C7</color>
+    <color name="amber_text">#92400E</color>
+    <color name="error">#BA1A1A</color>
+</resources>
